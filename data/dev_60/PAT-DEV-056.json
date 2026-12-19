@@ -1,0 +1,175 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-056",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-056",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-056",
+        "name": [
+          {
+            "use": "official",
+            "text": "Elias Qureshi",
+            "family": "Qureshi",
+            "given": [
+              "Elias"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1968-04-23"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-056-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-056-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-056"
+        },
+        "recordedDate": "2022-01-28",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-056-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-056-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-056"
+        },
+        "whenHandedOver": "2026-07-30",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-056-02",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-056-02",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "biologic"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1601380",
+              "display": "secukinumab 150 mg/mL subcutaneous pen"
+            }
+          ],
+          "text": "secukinumab 150 mg/mL subcutaneous pen"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-056"
+        },
+        "whenHandedOver": "2026-09-22",
+        "daysSupply": {
+          "value": 28,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-056-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-056-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-056"
+        },
+        "date": "2026-11-20",
+        "author": [
+          {
+            "display": "Dr. Martin Cho, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBSb3V0aW5lIGRlcm1hdG9sb2d5IHZpc2l0IGZvciBwZXJzaXN0ZW50IHNjYWx5IHJhc2guCkludGVydmFsIEhpc3Rvcnk6IExlc2lvbnMgcmVtYWluZWQgcmVmcmFjdG9yeSBkZXNwaXRlIGNvbnNpc3RlbnQgYmV0YW1ldGhhc29uZSAwLjA1JSBjcmVhbSB1c2UuIFBhdGllbnQgZGVuaWVzIHByaW9yIGJpb2xvZ2ljIHRoZXJhcHkgYW5kIGlzIGJpb2xvZ2ljLW5haXZlOyBzcGVjaWFsdHkgc2hpcG1lbnQgd2FzIHJlZnVzZWQgYW5kIG5ldmVyIHJlY2VpdmVkLgpDdXRhbmVvdXMgRXhhbTogRXhhbSBkZW1vbnN0cmF0ZXMgYWN0aXZlIGNocm9uaWMgcGxhcXVlIHBzb3JpYXNpcyBpbnZvbHZpbmcgdGhlIHNjYWxwIG1hcmdpbiBhbmQgYmlsYXRlcmFsIGZvcmVhcm1zLiBNZWFzdXJlZCBCU0EgdG9kYXkgaXMgMTQlLgpBc3Nlc3NtZW50IGFuZCBQbGFuOiBPcmRlcmVkIHJvdXRpbmUgYmFzZWxpbmUgbGFicyBhbmQgc2NoZWR1bGVkIHJldHVybiBkZXJtYXRvbG9neSB2aXNpdCBpbiBzaXggd2Vla3Mu",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

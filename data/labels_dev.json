@@ -1,0 +1,727 @@
+{
+  "dataset_version": "0.5.0",
+  "split": "dev_60",
+  "seed": 20260501,
+  "records": {
+    "PAT-DEV-001": {
+      "patient_id": "PAT-DEV-001",
+      "scenario_tag": "direct_negation",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-002": {
+      "patient_id": "PAT-DEV-002",
+      "scenario_tag": "diagnostic_uncertainty",
+      "c1_active_plaque_psoriasis": "Unresolved",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-003": {
+      "patient_id": "PAT-DEV-003",
+      "scenario_tag": "unbilled_office_samples",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-004": {
+      "patient_id": "PAT-DEV-004",
+      "scenario_tag": "claim_note_biologic_conflict",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    },
+    "PAT-DEV-005": {
+      "patient_id": "PAT-DEV-005",
+      "scenario_tag": "family_history_only",
+      "c1_active_plaque_psoriasis": "Unresolved",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 11.0,
+        "value_max": 11.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-006": {
+      "patient_id": "PAT-DEV-006",
+      "scenario_tag": "resolved_historical_disease",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 0.0,
+        "value_max": 0.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-007": {
+      "patient_id": "PAT-DEV-007",
+      "scenario_tag": "topical_fill_no_failure",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 13.0,
+        "value_max": 13.0
+      },
+      "c3_prior_topical_failure": "Unresolved",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-008": {
+      "patient_id": "PAT-DEV-008",
+      "scenario_tag": "bsa_exact_cutoff_10",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 10.0,
+        "value_max": 10.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-009": {
+      "patient_id": "PAT-DEV-009",
+      "scenario_tag": "added_non_l40_0_code",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-010": {
+      "patient_id": "PAT-DEV-010",
+      "scenario_tag": "matched_multi_note_worsening",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 16.0,
+        "value_max": 16.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-011": {
+      "patient_id": "PAT-DEV-011",
+      "scenario_tag": "matched_standard_12",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-012": {
+      "patient_id": "PAT-DEV-012",
+      "scenario_tag": "matched_exact_cutoff_15",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-013": {
+      "patient_id": "PAT-DEV-013",
+      "scenario_tag": "matched_exact_cutoff_20",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 20.0,
+        "value_max": 20.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-014": {
+      "patient_id": "PAT-DEV-014",
+      "scenario_tag": "matched_severe_22",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 22.0,
+        "value_max": 22.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-015": {
+      "patient_id": "PAT-DEV-015",
+      "scenario_tag": "matched_severe_25",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 25.0,
+        "value_max": 25.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-016": {
+      "patient_id": "PAT-DEV-016",
+      "scenario_tag": "matched_range_12_15",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-017": {
+      "patient_id": "PAT-DEV-017",
+      "scenario_tag": "matched_cancelled_biologic_ignored",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-018": {
+      "patient_id": "PAT-DEV-018",
+      "scenario_tag": "matched_eie_biologic_ignored",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-019": {
+      "patient_id": "PAT-DEV-019",
+      "scenario_tag": "matched_topical_failure_beats_controlled",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-020": {
+      "patient_id": "PAT-DEV-020",
+      "scenario_tag": "matched_decimal_bsa_structured_c4",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 10.0,
+        "value_max": 10.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-021": {
+      "patient_id": "PAT-DEV-021",
+      "scenario_tag": "added_inactive_l40_0",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-022": {
+      "patient_id": "PAT-DEV-022",
+      "scenario_tag": "added_refuted_l40_0",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-023": {
+      "patient_id": "PAT-DEV-023",
+      "scenario_tag": "added_eie_l40_0",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-024": {
+      "patient_id": "PAT-DEV-024",
+      "scenario_tag": "added_no_topical_claim",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 20.0,
+        "value_max": 20.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-025": {
+      "patient_id": "PAT-DEV-025",
+      "scenario_tag": "added_resolved_l40_0_flare",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 16.0,
+        "value_max": 19.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-026": {
+      "patient_id": "PAT-DEV-026",
+      "scenario_tag": "removed_low_bsa_4",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 4.0,
+        "value_max": 4.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-027": {
+      "patient_id": "PAT-DEV-027",
+      "scenario_tag": "removed_low_bsa_6",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 6.0,
+        "value_max": 6.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-028": {
+      "patient_id": "PAT-DEV-028",
+      "scenario_tag": "removed_low_bsa_8",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 8.0,
+        "value_max": 8.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-029": {
+      "patient_id": "PAT-DEV-029",
+      "scenario_tag": "removed_range_5_8",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 5.0,
+        "value_max": 8.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-030": {
+      "patient_id": "PAT-DEV-030",
+      "scenario_tag": "removed_topical_controlled",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-031": {
+      "patient_id": "PAT-DEV-031",
+      "scenario_tag": "removed_topical_naive",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-032": {
+      "patient_id": "PAT-DEV-032",
+      "scenario_tag": "removed_outside_biologic",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-033": {
+      "patient_id": "PAT-DEV-033",
+      "scenario_tag": "removed_incomplete_overridden_by_bio",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-034": {
+      "patient_id": "PAT-DEV-034",
+      "scenario_tag": "removed_current_biologic_note_only",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 20.0,
+        "value_max": 20.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-035": {
+      "patient_id": "PAT-DEV-035",
+      "scenario_tag": "removed_negated_psoriasis_seborrheic",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-036": {
+      "patient_id": "PAT-DEV-036",
+      "scenario_tag": "excluded_both_bio_confirmed",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-037": {
+      "patient_id": "PAT-DEV-037",
+      "scenario_tag": "excluded_not_currently_on_bio_with_fill",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-038": {
+      "patient_id": "PAT-DEV-038",
+      "scenario_tag": "excluded_bio_fill_only",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-039": {
+      "patient_id": "PAT-DEV-039",
+      "scenario_tag": "excluded_current_bio_and_fill",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 22.0,
+        "value_max": 22.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-040": {
+      "patient_id": "PAT-DEV-040",
+      "scenario_tag": "excluded_incomplete_with_bio_fill",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-041": {
+      "patient_id": "PAT-DEV-041",
+      "scenario_tag": "excluded_resolved_both",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 0.0,
+        "value_max": 0.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-042": {
+      "patient_id": "PAT-DEV-042",
+      "scenario_tag": "excluded_l40_9_low_bsa_6",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 6.0,
+        "value_max": 6.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-043": {
+      "patient_id": "PAT-DEV-043",
+      "scenario_tag": "excluded_guttate_not_plaque",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 8.0,
+        "value_max": 8.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-044": {
+      "patient_id": "PAT-DEV-044",
+      "scenario_tag": "excluded_topical_naive_no_fill",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-045": {
+      "patient_id": "PAT-DEV-045",
+      "scenario_tag": "excluded_inactive_code_topical_controlled",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-046": {
+      "patient_id": "PAT-DEV-046",
+      "scenario_tag": "excluded_refuted_and_negated",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 10.0,
+        "value_max": 10.0
+      },
+      "c3_prior_topical_failure": "Unresolved",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-047": {
+      "patient_id": "PAT-DEV-047",
+      "scenario_tag": "excluded_multiple_failures",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-DEV-048": {
+      "patient_id": "PAT-DEV-048",
+      "scenario_tag": "review_other_subject_spouse",
+      "c1_active_plaque_psoriasis": "Unresolved",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-049": {
+      "patient_id": "PAT-DEV-049",
+      "scenario_tag": "review_bare_historical_c1",
+      "c1_active_plaque_psoriasis": "Unresolved",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-050": {
+      "patient_id": "PAT-DEV-050",
+      "scenario_tag": "review_same_date_c1_conflict",
+      "c1_active_plaque_psoriasis": "Unresolved",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 16.0,
+        "value_max": 16.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-051": {
+      "patient_id": "PAT-DEV-051",
+      "scenario_tag": "review_bsa_spanning_8_12",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 8.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-052": {
+      "patient_id": "PAT-DEV-052",
+      "scenario_tag": "review_stale_bsa_omitted",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": "Unresolved",
+        "value_min": null,
+        "value_max": null
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-053": {
+      "patient_id": "PAT-DEV-053",
+      "scenario_tag": "review_same_date_bsa_conflict",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": "Unresolved",
+        "value_min": null,
+        "value_max": null
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-054": {
+      "patient_id": "PAT-DEV-054",
+      "scenario_tag": "review_topical_failure_vs_naive",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Unresolved",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-055": {
+      "patient_id": "PAT-DEV-055",
+      "scenario_tag": "review_incomplete_history_naive",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 20.0,
+        "value_max": 20.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    },
+    "PAT-DEV-056": {
+      "patient_id": "PAT-DEV-056",
+      "scenario_tag": "review_claim_conflict_secukinumab",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    },
+    "PAT-DEV-057": {
+      "patient_id": "PAT-DEV-057",
+      "scenario_tag": "review_l40_9_incomplete_history",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    },
+    "PAT-DEV-058": {
+      "patient_id": "PAT-DEV-058",
+      "scenario_tag": "review_missing_topical_evidence",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Unresolved",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-059": {
+      "patient_id": "PAT-DEV-059",
+      "scenario_tag": "review_inactive_code_missing_bsa",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": "Unresolved",
+        "value_min": null,
+        "value_max": null
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-DEV-060": {
+      "patient_id": "PAT-DEV-060",
+      "scenario_tag": "review_uncertain_biologic_exposure",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    }
+  }
+}

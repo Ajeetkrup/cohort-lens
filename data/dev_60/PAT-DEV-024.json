@@ -1,0 +1,175 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-024",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-024",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-024",
+        "name": [
+          {
+            "use": "official",
+            "text": "Devin Richter",
+            "family": "Richter",
+            "given": [
+              "Devin"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1984-08-14"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-024-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-024-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-024"
+        },
+        "recordedDate": "2020-03-11",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-024-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-024-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "cancelled",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197413",
+              "display": "betamethasone dipropionate 0.05% cream"
+            }
+          ],
+          "text": "betamethasone dipropionate 0.05% cream"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-024"
+        },
+        "whenHandedOver": "2026-08-19",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-024-02",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-024-02",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "other"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "314076",
+              "display": "lisinopril 10 mg oral tablet"
+            }
+          ],
+          "text": "lisinopril 10 mg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-024"
+        },
+        "whenHandedOver": "2026-09-01",
+        "daysSupply": {
+          "value": 90,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-024-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-024-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-024"
+        },
+        "date": "2026-11-20",
+        "author": [
+          {
+            "display": "Dr. Steven Park, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBSZWFzc2Vzc21lbnQgb2YgY2hyb25pYyBoeXBlcmtlcmF0b3RpYyBza2luIHBhdGNoZXMuCkludGVydmFsIEhpc3Rvcnk6IFBhdGllbnQgZmFpbGVkIHByaW9yIGJldGFtZXRoYXNvbmUgMC4wNSUgY3JlYW0gb2J0YWluZWQgdmlhIGNhc2gtcGF5IHBoYXJtYWN5IHdpdGggaW5hZGVxdWF0ZSByZXNwb25zZS4gQmlvbG9naWMtbmFpdmUgd2l0aCBubyBwcmlvciBleHBvc3VyZSB0byBiaW9sb2dpY3MuCkN1dGFuZW91cyBFeGFtOiBXZWxsLWRlbWFyY2F0ZWQgZXJ5dGhlbWF0b3VzIGxlc2lvbnMgY29uc2lzdGVudCB3aXRoIGFjdGl2ZSBwbGFxdWUgcHNvcmlhc2lzIGNvdmVyIHRoZSBleHRlbnNvciBlbGJvd3MgYW5kIGtuZWVzLiBPbiB0b2RheSdzIGV4YW0sIGludm9sdmVkIEJTQSBpcyAyMCUuCkFzc2Vzc21lbnQgYW5kIFBsYW46IENvbnRpbnVlIGJsYW5kIGVtb2xsaWVudHMgYW5kIGdlbnRsZSBza2luIGNhcmU7IGZvbGxvdyB1cCBpbiBmb3VyIHdlZWtzLg==",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "dataset_version": "0.5.0",
+  "split": "holdout_20",
+  "seed": 20260599,
+  "records": {
+    "PAT-HOLD-001": {
+      "patient_id": "PAT-HOLD-001",
+      "scenario_tag": "holdout_matched_standard",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-002": {
+      "patient_id": "PAT-HOLD-002",
+      "scenario_tag": "holdout_matched_exact_10",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 10.0,
+        "value_max": 10.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-003": {
+      "patient_id": "PAT-HOLD-003",
+      "scenario_tag": "holdout_matched_cancelled_bio_range",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-004": {
+      "patient_id": "PAT-HOLD-004",
+      "scenario_tag": "holdout_matched_failure_beats_controlled",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 21.0,
+        "value_max": 21.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-005": {
+      "patient_id": "PAT-HOLD-005",
+      "scenario_tag": "holdout_added_l40_9",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 17.0,
+        "value_max": 17.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-006": {
+      "patient_id": "PAT-HOLD-006",
+      "scenario_tag": "holdout_added_inactive_eie_bio",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 24.0,
+        "value_max": 24.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-007": {
+      "patient_id": "PAT-HOLD-007",
+      "scenario_tag": "holdout_removed_negated_c1",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 12.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-008": {
+      "patient_id": "PAT-HOLD-008",
+      "scenario_tag": "holdout_removed_resolved_c1",
+      "c1_active_plaque_psoriasis": "Failed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 0.0,
+        "value_max": 0.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-009": {
+      "patient_id": "PAT-HOLD-009",
+      "scenario_tag": "holdout_removed_low_bsa_6",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 6.0,
+        "value_max": 6.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-010": {
+      "patient_id": "PAT-HOLD-010",
+      "scenario_tag": "holdout_removed_topical_controlled",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-011": {
+      "patient_id": "PAT-HOLD-011",
+      "scenario_tag": "holdout_removed_office_samples_incomplete",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-HOLD-012": {
+      "patient_id": "PAT-HOLD-012",
+      "scenario_tag": "holdout_excluded_not_presently_on_bio",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-HOLD-013": {
+      "patient_id": "PAT-HOLD-013",
+      "scenario_tag": "holdout_excluded_bio_confirmed",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 19.0,
+        "value_max": 19.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Failed"
+    },
+    "PAT-HOLD-014": {
+      "patient_id": "PAT-HOLD-014",
+      "scenario_tag": "holdout_excluded_topical_naive",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 13.0,
+        "value_max": 13.0
+      },
+      "c3_prior_topical_failure": "Failed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-015": {
+      "patient_id": "PAT-HOLD-015",
+      "scenario_tag": "holdout_excluded_l40_9_range_4_7",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 4.0,
+        "value_max": 7.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-016": {
+      "patient_id": "PAT-HOLD-016",
+      "scenario_tag": "holdout_review_uncertain_c1",
+      "c1_active_plaque_psoriasis": "Unresolved",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 14.0,
+        "value_max": 14.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-017": {
+      "patient_id": "PAT-HOLD-017",
+      "scenario_tag": "holdout_review_spanning_8_12",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 8.0,
+        "value_max": 12.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-018": {
+      "patient_id": "PAT-HOLD-018",
+      "scenario_tag": "holdout_review_topical_mention",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 16.0,
+        "value_max": 16.0
+      },
+      "c3_prior_topical_failure": "Unresolved",
+      "c4_no_prior_biologic": "Passed"
+    },
+    "PAT-HOLD-019": {
+      "patient_id": "PAT-HOLD-019",
+      "scenario_tag": "holdout_review_claim_conflict",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 15.0,
+        "value_max": 15.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    },
+    "PAT-HOLD-020": {
+      "patient_id": "PAT-HOLD-020",
+      "scenario_tag": "holdout_review_incomplete_history",
+      "c1_active_plaque_psoriasis": "Passed",
+      "c2_latest_bsa": {
+        "status_override": null,
+        "value_min": 18.0,
+        "value_max": 18.0
+      },
+      "c3_prior_topical_failure": "Passed",
+      "c4_no_prior_biologic": "Unresolved"
+    }
+  }
+}

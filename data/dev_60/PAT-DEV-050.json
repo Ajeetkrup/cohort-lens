@@ -1,0 +1,179 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-050",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-050",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-050",
+        "name": [
+          {
+            "use": "official",
+            "text": "Arthur Caldwell",
+            "family": "Caldwell",
+            "given": [
+              "Arthur"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1985-08-03"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-050-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-050-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-050"
+        },
+        "recordedDate": "2024-08-27",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-050-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-050-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-050"
+        },
+        "whenHandedOver": "2026-09-16",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-050-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-050-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-050"
+        },
+        "date": "2026-11-26",
+        "author": [
+          {
+            "display": "Dr. Martin Cho, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBGb2xsb3ctdXAgZm9yIGNocm9uaWMgc2tpbiBwbGFxdWVzLgpJbnRlcnZhbCBIaXN0b3J5OiBQYXRpZW50IGZhaWxlZCBwcmlvciBiZXRhbWV0aGFzb25lIDAuMDUlIGNyZWFtIHdpdGggaW5hZGVxdWF0ZSByZXNwb25zZS4gUGF0aWVudCBpcyBiaW9sb2dpYy1uYWl2ZSB3aXRoIG5vIHByaW9yIGJpb2xvZ2ljIHRoZXJhcHkuCkN1dGFuZW91cyBFeGFtOiBBY3RpdmUgcGxhcXVlIHBzb3JpYXNpcyBvYnNlcnZlZCBvbiB0aGUgYmlsYXRlcmFsIGtuZWVzIGFuZCBzY2FscC4gQ3VycmVudCBhZmZlY3RlZCBCU0EgaXMgMTYlLgpBc3Nlc3NtZW50IGFuZCBQbGFuOiBPcmRlcmVkIHJvdXRpbmUgYmFzZWxpbmUgbGFicyBhbmQgc2NoZWR1bGVkIHJldHVybiBkZXJtYXRvbG9neSB2aXNpdCBpbiBzaXggd2Vla3Mu",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-050-02",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-050-02",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatopathology Addendum"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-050"
+        },
+        "date": "2026-11-26",
+        "author": [
+          {
+            "display": "Dr. Angela Morales, MD"
+          }
+        ],
+        "description": "Dermatopathology Addendum",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBTYW1lLWRheSBwYXRob2xvZ3kgcmV2aWV3IGFkZGVuZHVtLgpJbnRlcnZhbCBIaXN0b3J5OiBSZXZpZXdlZCBwdW5jaCBiaW9wc3kgc3BlY2ltZW4gc3VibWl0dGVkIGZyb20gbW9ybmluZyBlbmNvdW50ZXIuCkN1dGFuZW91cyBFeGFtOiBObyBwbGFxdWUgcHNvcmlhc2lzIGRldGVjdGVkIG9uIGRlcm1hdG9wYXRob2xvZ3kgcmV2aWV3LgpBc3Nlc3NtZW50IGFuZCBQbGFuOiBGbGFnZ2VkIGRpc2NvcmRhbmNlIGJldHdlZW4gY2xpbmljYWwgbm90ZSBhbmQgcGF0aG9sb2d5IGFkZGVuZHVtIGZvciBhdHRlbmRpbmcgcmVjb25jaWxpYXRpb24u",
+              "title": "Dermatopathology Addendum"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

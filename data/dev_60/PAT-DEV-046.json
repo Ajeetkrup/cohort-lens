@@ -1,0 +1,215 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-046",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-046",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-046",
+        "name": [
+          {
+            "use": "official",
+            "text": "Nathan Langford",
+            "family": "Langford",
+            "given": [
+              "Nathan"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1974-07-18"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-046-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-046-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-046"
+        },
+        "recordedDate": "2022-10-08",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "refuted"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-046-02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-046-02",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L20.9",
+              "display": "Atopic dermatitis, unspecified"
+            }
+          ],
+          "text": "Atopic dermatitis, unspecified"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-046"
+        },
+        "recordedDate": "2020-05-27",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-046-03",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-046-03",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "I10",
+              "display": "Essential (primary) hypertension"
+            }
+          ],
+          "text": "Essential (primary) hypertension"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-046"
+        },
+        "recordedDate": "2023-04-12",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-046-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-046-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-046"
+        },
+        "whenHandedOver": "2026-08-11",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-046-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-046-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-046"
+        },
+        "date": "2026-11-14",
+        "author": [
+          {
+            "display": "Dr. Robert Shah, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBDbGluaWMgdmlzaXQgZm9yIGNocm9uaWMgc2NhbHkgc2tpbiBlcnVwdGlvbi4KSW50ZXJ2YWwgSGlzdG9yeTogUGhhcm1hY3kgbGlzdHMgdHJpYW1jaW5vbG9uZSAwLjElIGNyZWFtIG9uIGZpbGU7IG91dGNvbWUgYXdhaXRzIHJldmlldy4gRGVuaWVzIHByaW9yIGJpb2xvZ2ljIGV4cG9zdXJlIG9yIHN5c3RlbWljIGJpb2xvZ2ljIHRyZWF0bWVudC4KQ3V0YW5lb3VzIEV4YW06IFBsYXF1ZSBwc29yaWFzaXMgaXMgYWJzZW50IG9uIGV4YW07IGJpb3BzeSBjb25maXJtZWQgYXRvcGljIGRlcm1hdGl0aXMuIE1lYXN1cmVkIEJTQSB0b2RheSBpcyAxMCUuCkFzc2Vzc21lbnQgYW5kIFBsYW46IFVwZGF0ZWQgZGVybWF0b2xvZ3kgZGlhZ25vc2lzIHRvIGF0b3BpYyBkZXJtYXRpdGlzOyBjb250aW51ZSBnZW50bGUgbW9pc3R1cml6ZXJzLg==",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

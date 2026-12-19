@@ -1,0 +1,141 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-HOLD-011",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": false
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-HOLD-011",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-HOLD-011",
+        "name": [
+          {
+            "use": "official",
+            "text": "Leila Echeverria",
+            "family": "Echeverria",
+            "given": [
+              "Leila"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "2002-07-25"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-HOLD-011-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-HOLD-011-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-HOLD-011"
+        },
+        "recordedDate": "2020-08-27",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-HOLD-011-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-HOLD-011-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "198299",
+              "display": "triamcinolone acetonide 0.1% cream"
+            }
+          ],
+          "text": "triamcinolone acetonide 0.1% cream"
+        },
+        "subject": {
+          "reference": "Patient/PAT-HOLD-011"
+        },
+        "whenHandedOver": "2026-08-08",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-HOLD-011-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-HOLD-011-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Consultation Letter"
+        },
+        "subject": {
+          "reference": "Patient/PAT-HOLD-011"
+        },
+        "date": "2026-11-18",
+        "author": [
+          {
+            "display": "Rebecca Goldstein, MD"
+          }
+        ],
+        "description": "Dermatology Consultation Letter",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "UmVmZXJyYWwgQ29uc3VsdGF0aW9uIExldHRlciAtIENhc2NhZGlhIE1lZGljYWwgRGVybWF0b2xvZ3kgQ2VudGVyCkRhdGUgb2YgU2VydmljZTogMjAyNi0xMS0xOCB8IFBhdGllbnQ6IExlaWxhIEVjaGV2ZXJyaWEKUmVhc29uIGZvciBSZWZlcnJhbDogQ29uc3VsdGF0aW9uIGZvciBvbmdvaW5nIHN5c3RlbWljIHRyZWF0bWVudCBwbGFubmluZwpDbGluaWNhbCBTdW1tYXJ5OiBXZSBldmFsdWF0ZWQgdGhpcyBwYXRpZW50IGZvciBvbmdvaW5nIGFjdGl2ZSBwbGFxdWUgcHNvcmlhc2lzIGFsb25nIHRoZSBiaWxhdGVyYWwgZXh0ZW5zb3IgZXh0cmVtaXRpZXMgYW5kIGx1bWJvc2FjcmFsIHNraW4uCkRlcm1hdG9sb2dpYyBFeGFtaW5hdGlvbjogUGxhcXVlIGJ1cmRlbiBpbnZvbHZlcyBhbiBhZmZlY3RlZCBib2R5IHN1cmZhY2UgYXJlYSBvZiAxOCUuClRyZWF0bWVudCBSZXZpZXc6IEN1dGFuZW91cyBsZXNpb25zIHByb2dyZXNzZWQgb24gY2xvYmV0YXNvbCBwcm9waW9uYXRlIG9pbnRtZW50IHdpdGhvdXQgYWRlcXVhdGUgaW1wcm92ZW1lbnQuIFRoZSByZWZlcnJpbmcgcGh5c2ljaWFuIGNvbmZpcm1lZCB0aGF0IHRoZSBwYXRpZW50IHByZXZpb3VzbHkgcmVjZWl2ZWQgdXN0ZWtpbnVtYWIgb2ZmaWNlIHNhbXBsZXMgYmVmb3JlIHJlbG9jYXRpbmcuCkltcHJlc3Npb24gYW5kIEZvbGxvdy1VcDogQmFzZWxpbmUgc2NyZWVuaW5nIHBhcmFtZXRlcnMgd2VyZSBjYXRhbG9nZWQgZm9yIGNvb3JkaW5hdGlvbiB3aXRoIHRoZSBwcmltYXJ5IGNhcmUgdGVhbS4KU2lnbmVkIGJ5IFJlYmVjY2EgR29sZHN0ZWluLCBNRA==",
+              "title": "Dermatology Consultation Letter"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

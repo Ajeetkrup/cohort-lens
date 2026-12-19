@@ -1,0 +1,179 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-053",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-053",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-053",
+        "name": [
+          {
+            "use": "official",
+            "text": "Ingrid Siddiqui",
+            "family": "Siddiqui",
+            "given": [
+              "Ingrid"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1951-10-12"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-053-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-053-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-053"
+        },
+        "recordedDate": "2022-03-23",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-053-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-053-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-053"
+        },
+        "whenHandedOver": "2026-09-03",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-053-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-053-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Morning Dermatology Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-053"
+        },
+        "date": "2026-11-25",
+        "author": [
+          {
+            "display": "Dr. Heather O'Neil, PA-C"
+          }
+        ],
+        "description": "Morning Dermatology Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBEZXJtYXRvbG9neSByZXR1cm4gdmlzaXQgZm9yIHN0dWJib3JuIHNraW4gc2NhbGluZy4KSW50ZXJ2YWwgSGlzdG9yeTogU2tpbiBwbGFxdWVzIHBlcnNpc3RlZCBkZXNwaXRlIHByaW9yIG1vbWV0YXNvbmUgMC4xJSBjcmVhbSB0aGVyYXB5LiBQYXRpZW50IGhhcyBuZXZlciByZWNlaXZlZCBiaW9sb2dpYyB0aGVyYXB5LgpDdXRhbmVvdXMgRXhhbTogQWN0aXZlIHBsYXF1ZSBwc29yaWFzaXMgaXMgcHJlc2VudCBvdmVyIHRoZSBlbGJvd3MgYW5kIHNoaW5zLiBBZmZlY3RlZCBCU0EgaXMgNiUuCkFzc2Vzc21lbnQgYW5kIFBsYW46IERvY3VtZW50ZWQgZWxpZ2liaWxpdHkgc2NyZWVuaW5nIHVwZGF0ZXMgYW5kIGFycmFuZ2VkIGZvbGxvdy11cCBpbiBmaXZlIHdlZWtzLg==",
+              "title": "Morning Dermatology Note"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-053-02",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-053-02",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Afternoon Attending Addendum"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-053"
+        },
+        "date": "2026-11-25",
+        "author": [
+          {
+            "display": "Dr. Steven Park, MD"
+          }
+        ],
+        "description": "Afternoon Attending Addendum",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBBdHRlbmRpbmcgY28tZXhhbSBzYW1lIGRheS4KSW50ZXJ2YWwgSGlzdG9yeTogUmVwZWF0ZWQgZnVsbCBjdXRhbmVvdXMgbWFwcGluZyBpbmNsdWRpbmcgc2NhbHAgYW5kIHBvc3RlcmlvciB0cnVuay4KQ3V0YW5lb3VzIEV4YW06IEFjdGl2ZSBwbGFxdWUgcHNvcmlhc2lzIGNvbmZpcm1lZCBvbiBhdHRlbmRpbmcgZXhhbS4gQWZmZWN0ZWQgQlNBIGlzIDE2JS4KQXNzZXNzbWVudCBhbmQgUGxhbjogRmxhZ2dlZCBkaXNjcmVwYW50IHNhbWUtZGF5IHN1cmZhY2UgYXJlYSBlc3RpbWF0ZXMgZm9yIGNsaW5pY2FsIHJldmlldy4=",
+              "title": "Afternoon Attending Addendum"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

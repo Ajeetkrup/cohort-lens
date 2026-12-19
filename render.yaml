@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cohort-lens
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: COHORT_LENS_CORS_ORIGINS
+        value: "http://localhost:5173,http://127.0.0.1:5173"

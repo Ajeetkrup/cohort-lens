@@ -1,0 +1,141 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-048",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-048",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-048",
+        "name": [
+          {
+            "use": "official",
+            "text": "Farid Whitman",
+            "family": "Whitman",
+            "given": [
+              "Farid"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1964-07-14"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-048-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-048-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-048"
+        },
+        "recordedDate": "2022-01-03",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-048-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-048-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-048"
+        },
+        "whenHandedOver": "2026-09-06",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-048-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-048-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-048"
+        },
+        "date": "2026-11-24",
+        "author": [
+          {
+            "display": "Dr. Steven Park, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBEZXJtYXRvbG9neSBldmFsdWF0aW9uIG9mIHBlcnNpc3RlbnQgc2tpbiByYXNoLgpJbnRlcnZhbCBIaXN0b3J5OiBTb2NpYWwgbm90ZTogdGhlIHBhdGllbnQncyBzcG91c2UgaGFzIHBsYXF1ZSBwc29yaWFzaXMuIFNraW4gcGxhcXVlcyBwZXJzaXN0ZWQgZGVzcGl0ZSBwcmlvciBjbG9iZXRhc29sIHByb3Bpb25hdGUgMC4wNSUgb2ludG1lbnQgdGhlcmFweS4gUGF0aWVudCBoYXMgbmV2ZXIgcmVjZWl2ZWQgYmlvbG9naWMgdGhlcmFweS4KQ3V0YW5lb3VzIEV4YW06IENocm9uaWMgc2NhbHkgcGF0Y2hlcyBhcHBlYXIgYWxvbmcgdGhlIGZvcmVhcm1zIGFuZCBsb3dlciBsZWdzOyBldGlvbG9neSByZW1haW5zIHVuZG9jdW1lbnRlZC4gRXN0aW1hdGVkIGN1cnJlbnQgQlNBOiAxNCUuCkFzc2Vzc21lbnQgYW5kIFBsYW46IEFkdmlzZWQgcmVwZWF0IGV2YWx1YXRpb24gd2l0aCBiaW9wc3kgdG8gY2xhcmlmeSByYXNoIGRpYWdub3Npcy4=",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

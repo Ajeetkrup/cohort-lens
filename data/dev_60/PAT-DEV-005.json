@@ -1,0 +1,141 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-005",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-005",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-005",
+        "name": [
+          {
+            "use": "official",
+            "text": "Rachel Castillo",
+            "family": "Castillo",
+            "given": [
+              "Rachel"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1971-08-22"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-005-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-005-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-005"
+        },
+        "recordedDate": "2022-10-26",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-005-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-005-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-005"
+        },
+        "whenHandedOver": "2026-09-14",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-005-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-005-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-005"
+        },
+        "date": "2026-11-26",
+        "author": [
+          {
+            "display": "Dr. Heather O'Neil, PA-C"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBGb2xsb3ctdXAgZm9yIGRpYWdub3N0aWMgcmV2aWV3IG9mIHBydXJpdGljIHBhdGNoZXMuCkludGVydmFsIEhpc3Rvcnk6IEZhbWlseSBoaXN0b3J5IGlzIG5vdGFibGUgYmVjYXVzZSB0aGUgcGF0aWVudCdzIG1vdGhlciBoYXMgcGxhcXVlIHBzb3JpYXNpcy4gUGF0aWVudCBmYWlsZWQgcHJpb3IgbW9tZXRhc29uZSAwLjElIGNyZWFtIHdpdGggaW5hZGVxdWF0ZSByZXNwb25zZS4gUGF0aWVudCBpcyBiaW9sb2dpYy1uYWl2ZSB3aXRoIG5vIHByaW9yIGJpb2xvZ2ljIHRoZXJhcHkuCkN1dGFuZW91cyBFeGFtOiBTY2F0dGVyZWQgZHJ5IHNjYWx5IHBhdGNoZXMgbm90ZWQgb24gdGhlIGZvcmVhcm1zIGFuZCBzaGlucyB3aXRob3V0IGNvbmZpcm1lZCBldGlvbG9neS4gQ3VycmVudCBhZmZlY3RlZCBCU0EgaXMgMTElLgpBc3Nlc3NtZW50IGFuZCBQbGFuOiBQZW5kaW5nIGRlcm1hdG9wYXRob2xvZ3kgY29uZmlybWF0aW9uIGJlZm9yZSBmaW5hbGl6aW5nIGRpYWdub3NpczsgcmV0dXJuIGluIGZvdXIgd2Vla3Mu",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

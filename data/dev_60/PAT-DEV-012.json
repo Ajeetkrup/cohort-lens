@@ -1,0 +1,175 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-012",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-012",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-012",
+        "name": [
+          {
+            "use": "official",
+            "text": "Kenji Sorensen",
+            "family": "Sorensen",
+            "given": [
+              "Kenji"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1989-09-09"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-012-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-012-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-012"
+        },
+        "recordedDate": "2024-02-11",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-012-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-012-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-012"
+        },
+        "whenHandedOver": "2026-09-18",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-012-02",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-012-02",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "198299",
+              "display": "triamcinolone acetonide 0.1% cream"
+            }
+          ],
+          "text": "triamcinolone acetonide 0.1% cream"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-012"
+        },
+        "whenHandedOver": "2026-08-04",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-012-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-012-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-012"
+        },
+        "date": "2026-11-22",
+        "author": [
+          {
+            "display": "Dr. Steven Park, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBFdmFsdWF0aW9uIG9mIG9uZ29pbmcgaXRjaHkgZXJ5dGhlbWF0b3VzIGxlc2lvbnMuCkludGVydmFsIEhpc3Rvcnk6IEluYWRlcXVhdGUgcmVzcG9uc2UgdG8gcHJpb3IgY2xvYmV0YXNvbCBwcm9waW9uYXRlIDAuMDUlIG9pbnRtZW50LiBObyBoaXN0b3J5IG9mIGJpb2xvZ2ljIHRoZXJhcHk7IHBhdGllbnQgcmVtYWlucyBiaW9sb2dpYy1uYWl2ZS4KQ3V0YW5lb3VzIEV4YW06IFBlcnNpc3RlbnQgcGxhcXVlIHBzb3JpYXNpcyByZW1haW5zIGFjdGl2ZSBvbiB0aGUgZXh0ZW5zb3IgZWxib3dzIGFuZCBrbmVlcy4gQWZmZWN0ZWQgQlNBIGVxdWFscyAxNSUgb24gZXhhbS4KQXNzZXNzbWVudCBhbmQgUGxhbjogQ29udGludWUgYmxhbmQgZW1vbGxpZW50cyBhbmQgZ2VudGxlIHNraW4gY2FyZTsgZm9sbG93IHVwIGluIGZvdXIgd2Vla3Mu",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

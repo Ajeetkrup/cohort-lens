@@ -1,0 +1,249 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-025",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-025",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-025",
+        "name": [
+          {
+            "use": "official",
+            "text": "Sonia Fuentes",
+            "family": "Fuentes",
+            "given": [
+              "Sonia"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1994-10-05"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-025-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-025-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "resolved"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-025"
+        },
+        "recordedDate": "2024-03-14",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-025-02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-025-02",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.9",
+              "display": "Psoriasis, unspecified"
+            }
+          ],
+          "text": "Psoriasis, unspecified"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-025"
+        },
+        "recordedDate": "2024-06-27",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-025-03",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-025-03",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "J30.9",
+              "display": "Allergic rhinitis, unspecified"
+            }
+          ],
+          "text": "Allergic rhinitis, unspecified"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-025"
+        },
+        "recordedDate": "2023-04-12",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-025-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-025-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-025"
+        },
+        "whenHandedOver": "2026-10-08",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-025-02",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-025-02",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "biologic"
+          }
+        ],
+        "status": "cancelled",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1744943",
+              "display": "ixekizumab 80 mg/mL subcutaneous autoinjector"
+            }
+          ],
+          "text": "ixekizumab 80 mg/mL subcutaneous autoinjector"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-025"
+        },
+        "whenHandedOver": "2026-10-20",
+        "daysSupply": {
+          "value": 28,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-025-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-025-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-025"
+        },
+        "date": "2026-11-19",
+        "author": [
+          {
+            "display": "Dr. Evelyn Brooks, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBGb2xsb3ctdXAgZm9yIGNocm9uaWMgc2tpbiBwbGFxdWVzLgpJbnRlcnZhbCBIaXN0b3J5OiBQYXRpZW50IGZhaWxlZCBwcmlvciB0cmlhbWNpbm9sb25lIDAuMSUgY3JlYW0gd2l0aCBpbmFkZXF1YXRlIHJlc3BvbnNlLiBQYXRpZW50IGlzIGJpb2xvZ2ljLW5haXZlIHdpdGggbm8gcHJpb3IgYmlvbG9naWMgdGhlcmFweS4KQ3V0YW5lb3VzIEV4YW06IEFjdGl2ZSBwbGFxdWUgcHNvcmlhc2lzIGlzIHByZXNlbnQgb3ZlciB0aGUgbG93ZXIgYmFjayBhbmQgc2hpbnMuIEN1cnJlbnQgYWZmZWN0ZWQgQlNBIGlzIDE24oCTMTklLgpBc3Nlc3NtZW50IGFuZCBQbGFuOiBSZXZpZXdlZCBkYWlseSBtb2lzdHVyaXplciByZWdpbWVuIGFuZCB0cmlnZ2VyIGF2b2lkYW5jZTsgcmVhc3Nlc3MgbmV4dCBtb250aC4=",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

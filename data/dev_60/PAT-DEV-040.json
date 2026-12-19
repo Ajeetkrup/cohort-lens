@@ -1,0 +1,212 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-040",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": false
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-040",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-040",
+        "name": [
+          {
+            "use": "official",
+            "text": "Wesley Dominguez",
+            "family": "Dominguez",
+            "given": [
+              "Wesley"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1975-08-19"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-040-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-040-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-040"
+        },
+        "recordedDate": "2020-11-19",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-040-02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-040-02",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E78.5",
+              "display": "Hyperlipidemia, unspecified"
+            }
+          ],
+          "text": "Hyperlipidemia, unspecified"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-040"
+        },
+        "recordedDate": "2023-04-12",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-040-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-040-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-040"
+        },
+        "whenHandedOver": "2026-05-08",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-040-02",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-040-02",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "biologic"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "884185",
+              "display": "ustekinumab 45 mg/0.5 mL subcutaneous syringe"
+            }
+          ],
+          "text": "ustekinumab 45 mg/0.5 mL subcutaneous syringe"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-040"
+        },
+        "whenHandedOver": "2026-08-01",
+        "daysSupply": {
+          "value": 84,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-040-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-040-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-040"
+        },
+        "date": "2026-11-20",
+        "author": [
+          {
+            "display": "Dr. Robert Shah, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBGb2xsb3ctdXAgZm9yIGNocm9uaWMgc2tpbiBwbGFxdWVzLgpJbnRlcnZhbCBIaXN0b3J5OiBQYXRpZW50IGZhaWxlZCBwcmlvciBjYWxjaXBvdHJpZW5lIDAuMDA1JSBvaW50bWVudCB3aXRoIGluYWRlcXVhdGUgcmVzcG9uc2UuIFByZXZpb3VzbHkgdHJlYXRlZCB3aXRoIHVzdGVraW51bWFiIGluamVjdGlvbnMgZWFybGllciB0aGlzIHllYXIuCkN1dGFuZW91cyBFeGFtOiBBY3RpdmUgcGxhcXVlIHBzb3JpYXNpcyBpcyBwcmVzZW50IG92ZXIgdGhlIHBvc3RlcmlvciB0aGlnaHMgYW5kIGVsYm93cy4gQ3VycmVudCBhZmZlY3RlZCBCU0EgaXMgMTIlLgpBc3Nlc3NtZW50IGFuZCBQbGFuOiBEaXNjdXNzZWQgcGhvdG9wcm90ZWN0aW9uIGFuZCBkcnktc2tpbiBtYWludGVuYW5jZTsgcmV0dXJuIHRvIGNsaW5pYyBpbiBmb3VyIHdlZWtzLg==",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

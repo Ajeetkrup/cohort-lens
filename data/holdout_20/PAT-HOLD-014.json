@@ -1,0 +1,141 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-HOLD-014",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-HOLD-014",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-HOLD-014",
+        "name": [
+          {
+            "use": "official",
+            "text": "Raymond Rosenfeld",
+            "family": "Rosenfeld",
+            "given": [
+              "Raymond"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1994-08-03"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-HOLD-014-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-HOLD-014-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-HOLD-014"
+        },
+        "recordedDate": "2022-02-22",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-HOLD-014-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-HOLD-014-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "other"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "966222",
+              "display": "levothyroxine sodium 50 mcg oral tablet"
+            }
+          ],
+          "text": "levothyroxine sodium 50 mcg oral tablet"
+        },
+        "subject": {
+          "reference": "Patient/PAT-HOLD-014"
+        },
+        "whenHandedOver": "2026-08-14",
+        "daysSupply": {
+          "value": 90,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-HOLD-014-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-HOLD-014-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Consultation Letter"
+        },
+        "subject": {
+          "reference": "Patient/PAT-HOLD-014"
+        },
+        "date": "2026-11-15",
+        "author": [
+          {
+            "display": "Benjamin Tan, MD"
+          }
+        ],
+        "description": "Dermatology Consultation Letter",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "UmVmZXJyYWwgQ29uc3VsdGF0aW9uIExldHRlciAtIEhhcmJvcnZpZXcgQ3V0YW5lb3VzIFNwZWNpYWx0eSBHcm91cApEYXRlIG9mIFNlcnZpY2U6IDIwMjYtMTEtMTUgfCBQYXRpZW50OiBSYXltb25kIFJvc2VuZmVsZApSZWFzb24gZm9yIFJlZmVycmFsOiBJbml0aWFsIHNwZWNpYWxpc3QgZXZhbHVhdGlvbiBvZiB1bnRyZWF0ZWQgc2tpbiBwbGFxdWVzCkNsaW5pY2FsIFN1bW1hcnk6IENvbnN1bHRhdGlvbiBjb25maXJtZWQgYWN0aXZlIHBzb3JpYXNpcyB2dWxnYXJpcyBkaXN0cmlidXRlZCBhY3Jvc3MgdGhlIGRvcnNhbCBmb3JlYXJtcywgYWJkb21lbiwgYW5kIGxvd2VyIGxlZ3MuCkRlcm1hdG9sb2dpYyBFeGFtaW5hdGlvbjogRHVyaW5nIHRvZGF5J3MgY29uc3VsdGF0aW9uLCBlc3RpbWF0ZWQgYm9keSBzdXJmYWNlIGFyZWEgbWVhc3VyZXMgMTMlLgpUcmVhdG1lbnQgUmV2aWV3OiBUaGUgcmVmZXJyZWQgaW5kaXZpZHVhbCBoYXMgbmV2ZXIgdHJpZWQgdG9waWNhbCB0aGVyYXB5IGFuZCByZW1haW5zIHRvcGljYWwtbmFpdmUuIENoYXJ0IHJlY29uY2lsaWF0aW9uIGluZGljYXRlcyBubyBwcmlvciBiaW9sb2dpYyB0aGVyYXB5IGFuZCBubyBoaXN0b3J5IG9mIGJpb2xvZ2ljIGV4cG9zdXJlLgpJbXByZXNzaW9uIGFuZCBGb2xsb3ctVXA6IFdlIHJlY29tbWVuZGVkIGNvbnRpbnVlZCBnZW50bGUgbW9pc3R1cml6aW5nIGNhcmUgYW5kIGFycmFuZ2VkIHJvdXRpbmUgb3V0cGF0aWVudCByZS1ldmFsdWF0aW9uLgpTaWduZWQgYnkgQmVuamFtaW4gVGFuLCBNRA==",
+              "title": "Dermatology Consultation Letter"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

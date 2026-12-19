@@ -1,0 +1,178 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-035",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-035",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-035",
+        "name": [
+          {
+            "use": "official",
+            "text": "Anika Galloway",
+            "family": "Galloway",
+            "given": [
+              "Anika"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1970-02-03"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-035-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-035-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-035"
+        },
+        "recordedDate": "2024-08-25",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-035-02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-035-02",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L21.9",
+              "display": "Seborrheic dermatitis, unspecified"
+            }
+          ],
+          "text": "Seborrheic dermatitis, unspecified"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-035"
+        },
+        "recordedDate": "2022-04-10",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-035-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-035-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-035"
+        },
+        "whenHandedOver": "2026-08-29",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-035-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-035-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-035"
+        },
+        "date": "2026-11-15",
+        "author": [
+          {
+            "display": "Dr. Heather O'Neil, PA-C"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBSZWFzc2Vzc21lbnQgb2YgbG9jYWxpemVkIGRlcm1hdGl0aXMuCkludGVydmFsIEhpc3Rvcnk6IFBhdGllbnQgZmFpbGVkIHByaW9yIG1vbWV0YXNvbmUgMC4xJSBjcmVhbSB3aXRoIGluYWRlcXVhdGUgcmVzcG9uc2UuIFBhdGllbnQgaXMgYmlvbG9naWMtbmFpdmUgd2l0aCBubyBwcmlvciBiaW9sb2dpYyB0aGVyYXB5LgpDdXRhbmVvdXMgRXhhbTogTm8gZXZpZGVuY2Ugb2YgcGxhcXVlIHBzb3JpYXNpcyBvbiBleGFtIHRvZGF5OyBmaW5kaW5ncyByZXByZXNlbnQgc2Vib3JyaGVpYyBkZXJtYXRpdGlzLiBDdXJyZW50IGFmZmVjdGVkIEJTQSBpcyAxMiUuCkFzc2Vzc21lbnQgYW5kIFBsYW46IFJlYXNzdXJlZCBwYXRpZW50IHJlZ2FyZGluZyBzZWJvcnJoZWljIGRlcm1hdGl0aXMgZGlhZ25vc2lzOyByZXR1cm4gaW4gZWlnaHQgd2Vla3Mu",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "model_version": "0.5.0-logreg-tfidf",
+  "dataset_version": "0.5.0",
+  "trained_at_utc": "2026-12-19T00:45:45.598822+00:00",
+  "seed": 20260503,
+  "sklearn_version": "1.10.0",
+  "num_examples": 3596,
+  "num_features": 15234,
+  "best_c_subject": 0.5,
+  "best_c_assertion": 4.0,
+  "cv5_subject_macro_f1": 1.0,
+  "cv5_assertion_macro_f1": 0.9998,
+  "train_subject_accuracy": 1.0,
+  "train_assertion_accuracy": 1.0,
+  "span_type_counts": {
+    "biologic_current_use": 276,
+    "biologic_ever_use": 437,
+    "bsa_measurement": 666,
+    "plaque_psoriasis": 1450,
+    "topical_controlled": 198,
+    "topical_failure": 342,
+    "topical_mention": 109,
+    "topical_naive": 118
+  },
+  "subject_counts": {
+    "family": 304,
+    "other": 213,
+    "patient": 3079
+  },
+  "assertion_counts": {
+    "affirmed": 1507,
+    "historical": 895,
+    "negated": 721,
+    "uncertain": 473
+  },
+  "overlap_check": {
+    "dev_sentences_checked": 254,
+    "holdout_sentences_checked": 128,
+    "dev_overlap": 0,
+    "holdout_overlap": 0
+  },
+  "artifact_path": "backend/artifacts/context_classifier_v0.5.0.joblib",
+  "train_corpus_path": "data/train_clauses.jsonl"
+}

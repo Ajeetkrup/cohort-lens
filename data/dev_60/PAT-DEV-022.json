@@ -1,0 +1,178 @@
+{
+  "resourceType": "Bundle",
+  "id": "bundle-PAT-DEV-022",
+  "type": "collection",
+  "extension": [
+    {
+      "url": "https://cohort-lens.example/fhir/StructureDefinition/dispense-history-complete",
+      "valueBoolean": true
+    }
+  ],
+  "entry": [
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Patient/PAT-DEV-022",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "PAT-DEV-022",
+        "name": [
+          {
+            "use": "official",
+            "text": "Hector Lindholm",
+            "family": "Lindholm",
+            "given": [
+              "Hector"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1956-03-04"
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-022-01",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-022-01",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "L40.0",
+              "display": "Psoriasis vulgaris"
+            }
+          ],
+          "text": "Psoriasis vulgaris"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-022"
+        },
+        "recordedDate": "2020-11-13",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "refuted"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/Condition/COND-PAT-DEV-022-02",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "COND-PAT-DEV-022-02",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+              "code": "E78.5",
+              "display": "Hyperlipidemia, unspecified"
+            }
+          ],
+          "text": "Hyperlipidemia, unspecified"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-022"
+        },
+        "recordedDate": "2023-04-12",
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/MedicationDispense/DISP-PAT-DEV-022-01",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "DISP-PAT-DEV-022-01",
+        "extension": [
+          {
+            "url": "https://cohort-lens.example/fhir/StructureDefinition/medication-class",
+            "valueCode": "topical_psoriasis"
+          }
+        ],
+        "status": "completed",
+        "medicationCodeableConcept": {
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "197524",
+              "display": "clobetasol propionate 0.05% ointment"
+            }
+          ],
+          "text": "clobetasol propionate 0.05% ointment"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-022"
+        },
+        "whenHandedOver": "2026-08-27",
+        "daysSupply": {
+          "value": 30,
+          "unit": "d",
+          "system": "http://unitsofmeasure.org",
+          "code": "d"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://cohort-lens.example/fhir/DocumentReference/NOTE-PAT-DEV-022-01",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "NOTE-PAT-DEV-022-01",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Dermatology Progress Note"
+        },
+        "subject": {
+          "reference": "Patient/PAT-DEV-022"
+        },
+        "date": "2026-11-22",
+        "author": [
+          {
+            "display": "Dr. Robert Shah, MD"
+          }
+        ],
+        "description": "Dermatology Progress Note",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain; charset=utf-8",
+              "language": "en",
+              "data": "Q2hpZWYgQ29tcGxhaW50OiBFdmFsdWF0aW9uIG9mIG9uZ29pbmcgaXRjaHkgZXJ5dGhlbWF0b3VzIGxlc2lvbnMuCkludGVydmFsIEhpc3Rvcnk6IEluYWRlcXVhdGUgcmVzcG9uc2UgdG8gcHJpb3IgY2FsY2lwb3RyaWVuZSAwLjAwNSUgb2ludG1lbnQuIE5vIGhpc3Rvcnkgb2YgYmlvbG9naWMgdGhlcmFweTsgcGF0aWVudCByZW1haW5zIGJpb2xvZ2ljLW5haXZlLgpDdXRhbmVvdXMgRXhhbTogUGVyc2lzdGVudCBwbGFxdWUgcHNvcmlhc2lzIHJlbWFpbnMgYWN0aXZlIG9uIHRoZSBwb3N0ZXJpb3IgdGhpZ2hzIGFuZCBlbGJvd3MuIEFmZmVjdGVkIEJTQSBlcXVhbHMgMTUlIG9uIGV4YW0uCkFzc2Vzc21lbnQgYW5kIFBsYW46IERpc2N1c3NlZCBwaG90b3Byb3RlY3Rpb24gYW5kIGRyeS1za2luIG1haW50ZW5hbmNlOyByZXR1cm4gdG8gY2xpbmljIGluIGZvdXIgd2Vla3Mu",
+              "title": "Dermatology Progress Note"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
