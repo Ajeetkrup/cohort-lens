@@ -1,0 +1,14 @@
+.venv/
+.pytest_cache/
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+frontend/node_modules/
+frontend/dist/
+tests/
+scripts/
+docs/
+data/train_clauses.jsonl
+.env*
+*.log

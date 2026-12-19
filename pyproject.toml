@@ -7,6 +7,21 @@ name = "cohort-lens"
 version = "0.5.0"
 description = "Cohort Lens (Draft 0.5) — synthetic FHIR R4 psoriasis cohort review prototype"
 requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.168.3",
+  "uvicorn[standard]==0.58.0",
+  "pydantic==2.14.4",
+  "scikit-learn==1.10.0",
+  "numpy==2.5.5",
+  "scipy==1.18.1",
+  "joblib==1.6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "httpx==0.29.0",
+]
 
 [tool.setuptools.packages.find]
 include = ["backend*"]

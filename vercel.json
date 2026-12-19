@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm --prefix frontend ci --no-audit --no-fund",
+  "buildCommand": "npm --prefix frontend run build",
+  "outputDirectory": "frontend/dist",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{backend/**,data/dev_60/**,data/holdout_20/**,data/labels_dev.json,data/labels_holdout.json}",
+      "excludeFiles": "{frontend/**,tests/**,scripts/**,docs/**,data/train_clauses.jsonl,**/__pycache__/**,**/*.pyc}"
+    }
+  },
+  "rewrites": [
+    { "source": "/health", "destination": "/api/index.py" },
+    { "source": "/cohort", "destination": "/api/index.py" },
+    { "source": "/records/:path*", "destination": "/api/index.py" },
+    { "source": "/eval/:path*", "destination": "/api/index.py" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
